@@ -1,0 +1,92 @@
+{
+  "as_of": "2020-01-01",
+  "queries": [
+    "SAMPLE-M1"
+  ],
+  "agencies": [
+    "EX001"
+  ],
+  "questions": [
+    "Did an outside agency review the timeline?",
+    "Which archive records mention the ferry?"
+  ],
+  "sources": [
+    {
+      "kind": "missing",
+      "ref": "STATE",
+      "file": "state.csv",
+      "cite": "Fictional state missing-person export",
+      "published": "2019-09-01",
+      "columns": {
+        "id": "Case ID",
+        "date": "Last contact"
+      }
+    },
+    {
+      "kind": "found",
+      "ref": "UP",
+      "file": "found.csv",
+      "cite": "Fictional unidentified-person register",
+      "published": "2019-09-01"
+    },
+    {
+      "kind": "article",
+      "ref": "PRESS",
+      "file": "press.txt",
+      "cite": "Fictional local newspaper",
+      "published": "2019-09-01"
+    },
+    {
+      "kind": "court",
+      "ref": "COURT",
+      "file": "court.txt",
+      "cite": "Fictional court filing",
+      "published": "2019-09-01",
+      "links": [
+        "SAMPLE-M1"
+      ]
+    },
+    {
+      "kind": "obituary",
+      "ref": "OBIT",
+      "file": "obit.txt",
+      "cite": "Fictional memorial archive",
+      "published": "2019-09-01"
+    },
+    {
+      "kind": "genealogy",
+      "ref": "TREE",
+      "file": "tree.txt",
+      "cite": "Fictional historical directory",
+      "published": "2019-09-01"
+    },
+    {
+      "kind": "bulletin",
+      "ref": "DOE",
+      "file": "bulletin.txt",
+      "cite": "Fictional case bulletin",
+      "published": "2019-09-01"
+    },
+    {
+      "kind": "assertions",
+      "ref": "LEDGER",
+      "file": "assertions.csv",
+      "cite": "Analyst transcriptions",
+      "published": "2019-09-01"
+    },
+    {
+      "kind": "imagery",
+      "ref": "AERIAL",
+      "file": "scenes.json",
+      "cite": "Fictional imagery index",
+      "published": "2019-09-01"
+    },
+    {
+      "kind": "homicides",
+      "ref": "SHR",
+      "file": "homicides.csv",
+      "cite": "Fictional incident export",
+      "published": "2019-09-01"
+    }
+  ]
+}
