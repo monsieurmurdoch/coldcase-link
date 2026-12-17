@@ -1,8 +1,10 @@
 # Coldcase Link
 
-An offline Python tool for comparing public missing-person and unidentified-person records and auditing death investigations. It produces a private HTML review and a machine-readable evidence file. A separate experiment replays three documented identifications against a frozen archive.
+An offline Python tool for comparing public missing-person and unidentified-person records and auditing death investigations. It produces a private HTML review and a machine-readable evidence file. Two historical experiments use a frozen archive.
 
-**The three known matches ranked 2nd, 5th and 1st.** Only one was the first result. One reverse search raised a false flag when we removed the answer. These results measure retrieval on selected historical cases. They do not establish anyone’s identity, resolve a new case or predict how often the tool will work.
+**[100-case experiment](study/expanded/README.md)** · Among 31 documented pairs, the correct record appeared in the first five 13 times. Time and distance alone found 9. The other 69 searches were later-recovery controls. Five of six automatic alerts across the 100 searches were apparently wrong. Keep results private and verify every lead independently.
+
+The earlier [three-case pilot](#reproduce-the-historical-test) found all three within five. Its cases were excluded from the expanded sample. Neither study identifies a new person.
 
 ## Try it
 
@@ -27,10 +29,11 @@ Stop with Ctrl-C. Only trusted sources explicitly listed in your manifest can be
 ## Reproduce the historical test
 
 ```sh
+python3 -m coldcase.expanded --check
 python3 -m coldcase.study --check
 ```
 
-This separate command downloads a 15.6 MB historical GeoJSON file from a fixed GitHub commit, checks SHA-256, runs locally and compares the result to [the checked-in counts](study/results.json). For a fully offline run supply `--archive /path/to/city_geojson.json`. The repository contains no bulk case data. If the source disappears or changes, verification fails. Do not substitute a live registry.
+Each command downloads a 15.6 MB historical GeoJSON file from a fixed GitHub commit, checks SHA-256, runs locally and compares the result to the checked-in [expansion](study/expanded/results.json) or [pilot](study/results.json) counts. For a fully offline run supply `--archive /path/to/city_geojson.json`. The repository contains no bulk case data. If the source disappears or changes, verification fails. Do not substitute a live registry.
 
 | Pilot | Eligible recovery records | Time and distance only | With age and recorded sex | Strict review flag |
 | --- | ---: | ---: | ---: | --- |
@@ -54,7 +57,7 @@ Reverse ranks were 6, 4 and 1. The reverse runs use the same people. Removing C�
 * A researcher knew the outcomes when picking this cohort. The [protocol](study/PROTOCOL.md) and [comparison code](coldcase/rank.py) were committed before the first ranking. The comparator sees only dates, city coordinates, recorded sex and age ranges. The evaluator looks up answers separately. No model or internet search participates in ranking. It is possible that earlier leads existed outside the cited register.
 * The first local replay took about 0.30 seconds excluding acquisition. A clean network replay took about 3 seconds. No paid API calls were involved. Manual sourcing and review were not timed separately, so the end-to-end research cost is unknown.
 
-To extend the test, use a separate outcome CSV with the same columns as `study/pilot.csv` and `python3 -m coldcase.study --labels private/cohort.csv`. The current harness accepts additional pairs present in this specific archive with reported leads after its cutoff. A 100-case study still needs independently verified labels and an audit of coverage. Do not choose more cases by searching for high scores.
+To extend the test, use a separate outcome CSV with the same columns as `study/pilot.csv` and `python3 -m coldcase.study --labels private/cohort.csv`. The current harness accepts additional pairs present in this specific archive with reported leads after its cutoff. A future test of 100 positive pairs still needs 69 further verified pairs and independent label review. Do not choose more cases by searching for high scores.
 
 ## Scope and contributions
 
