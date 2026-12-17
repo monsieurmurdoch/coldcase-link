@@ -1,0 +1,90 @@
+{
+  "sha256": "29763d1ac39808a873903d72a813be53a30d67a9e9ca4ab425cbbca53378066a",
+  "cutoff": "2020-05-19",
+  "archive": {
+    "missing_raw": 16655,
+    "missing_valid": 16651,
+    "unidentified_raw": 10147,
+    "unidentified_valid": 10142,
+    "unidentified_invalid": 3,
+    "unidentified_future": 2,
+    "missing_future": 2,
+    "missing_invalid": 2
+  },
+  "forward": {
+    "n": 3,
+    "top1": 1,
+    "top5": 3,
+    "mrr": 0.56667,
+    "true_flag": 1,
+    "wrong_flag": 0,
+    "withheld_flag": 0,
+    "cases": [
+      {
+        "eligible": 9052,
+        "rank": 2,
+        "baseline_rank": 3,
+        "ahead_or_tied": 1,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "eligible": 5371,
+        "rank": 5,
+        "baseline_rank": 27,
+        "ahead_or_tied": 4,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "eligible": 2302,
+        "rank": 1,
+        "baseline_rank": 1,
+        "ahead_or_tied": 0,
+        "true_flag": true,
+        "wrong_flag": false,
+        "withheld_flag": false
+      }
+    ]
+  },
+  "reverse": {
+    "n": 3,
+    "top1": 1,
+    "top5": 2,
+    "mrr": 0.47222,
+    "true_flag": 1,
+    "wrong_flag": 0,
+    "withheld_flag": 1,
+    "cases": [
+      {
+        "eligible": 1554,
+        "rank": 6,
+        "baseline_rank": 9,
+        "ahead_or_tied": 5,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "eligible": 5952,
+        "rank": 4,
+        "baseline_rank": 12,
+        "ahead_or_tied": 3,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "eligible": 10768,
+        "rank": 1,
+        "baseline_rank": 1,
+        "ahead_or_tied": 0,
+        "true_flag": true,
+        "wrong_flag": false,
+        "withheld_flag": true
+      }
+    ]
+  }
+}
