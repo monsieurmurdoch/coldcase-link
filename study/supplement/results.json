@@ -1,0 +1,116 @@
+{
+  "archive_sha256": "29763d1ac39808a873903d72a813be53a30d67a9e9ca4ab425cbbca53378066a",
+  "R006": {
+    "literal_matches": 0,
+    "age_sensitivity": {
+      "25": {
+        "forward": {
+          "eligible": 6585,
+          "rank": 7,
+          "baseline_rank": 1,
+          "true_flag": false
+        },
+        "reverse": {
+          "eligible": 4362,
+          "rank": 8,
+          "baseline_rank": 1,
+          "true_flag": false
+        }
+      },
+      "26": {
+        "forward": {
+          "eligible": 6585,
+          "rank": 4,
+          "baseline_rank": 1,
+          "true_flag": false
+        },
+        "reverse": {
+          "eligible": 4362,
+          "rank": 5,
+          "baseline_rank": 1,
+          "true_flag": false
+        }
+      },
+      "unspecified": {
+        "forward": {
+          "eligible": 6585,
+          "rank": 1,
+          "baseline_rank": 1,
+          "true_flag": false
+        },
+        "reverse": {
+          "eligible": 4362,
+          "rank": 1,
+          "baseline_rank": 1,
+          "true_flag": false
+        }
+      }
+    },
+    "december_days_no_age": {
+      "days": 31,
+      "best": 1,
+      "worst": 1,
+      "top_five_days": 31
+    }
+  },
+  "R064": {
+    "literal_matches": 0,
+    "same_day_national": 1,
+    "same_day_county_and_sex": 1,
+    "approximate_age_inside_range": true
+  },
+  "P01": {
+    "source_date": "2019-11-22",
+    "published_by_archive_cutoff": true,
+    "original_reverse": {
+      "eligible": 14647,
+      "rank": 458,
+      "baseline_rank": 48,
+      "true_flag": false
+    },
+    "sensitivity": {
+      "4_weeks": {
+        "eligible": 14595,
+        "rank": 450,
+        "baseline_rank": 40,
+        "true_flag": false
+      },
+      "6_weeks": {
+        "eligible": 14569,
+        "rank": 444,
+        "baseline_rank": 35,
+        "true_flag": false
+      },
+      "8_weeks": {
+        "eligible": 14542,
+        "rank": 442,
+        "baseline_rank": 33,
+        "true_flag": false
+      }
+    }
+  },
+  "P18": {
+    "source_date": "2024-12-19",
+    "published_by_archive_cutoff": false,
+    "original_reverse": {
+      "eligible": 13257,
+      "rank": 537,
+      "baseline_rank": 21,
+      "true_flag": false
+    },
+    "sensitivity": {
+      "latest_end_2014": {
+        "eligible": 12518,
+        "rank": 376,
+        "baseline_rank": 4,
+        "true_flag": false
+      }
+    }
+  },
+  "document_checks": {
+    "obituary_day_recovery_count": 0,
+    "municipal_bulletin_age": true,
+    "county_register_age_date": true,
+    "state_register_year_county": true
+  }
+}

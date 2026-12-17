@@ -1,0 +1,28 @@
+{
+  "cases": 8,
+  "with_clock_comparison": 1,
+  "geography": {
+    "municipality": 6,
+    "nearby place": 1,
+    "rural county": 1
+  },
+  "initial": {
+    "suicide": 8
+  },
+  "record": {
+    "certificate unverified": 1,
+    "conflicting reports": 1,
+    "inquest homicide": 1,
+    "suicide retained": 2,
+    "uncertain": 3
+  },
+  "proceeding": {
+    "acquittal": 1,
+    "civil dismissal": 1,
+    "grand jury": 1,
+    "inquest": 1,
+    "investigation": 2,
+    "no contest": 1,
+    "review": 1
+  }
+}

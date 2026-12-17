@@ -6,6 +6,11 @@ An offline Python tool for comparing public missing-person and unidentified-pers
 
 The earlier [three-case pilot](#reproduce-the-historical-test) found all three within five. Its cases were excluded from the expanded sample. Neither study identifies a new person.
 
+## Follow-up studies
+
+* [Eight small-town death reviews](study/review/README.md) separate original rulings, later reviews, court outcomes and evidence about the quality of the investigation. Validate source references or produce a private report with `python3 -m coldcase.death_review example/series.json`.
+* [What historical records added](study/supplement/README.md) tests newspaper reporting, a court filing and time estimates, with additional checks against agency records and an obituary. Replay with `python3 -m coldcase.supplement --check`.
+
 ## Try it
 
 Use Python 3.10 or newer from the repository root. The core has no package dependencies. No API key or local model is required.

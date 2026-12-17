@@ -1,0 +1,82 @@
+[
+  {
+    "key": "fiction",
+    "name": "Fictional record",
+    "place": "Example town",
+    "year": 2005,
+    "population": 4300,
+    "geography": "municipality",
+    "initial": "suicide",
+    "record": "uncertain",
+    "proceeding": "review",
+    "label": "The official review left the manner unresolved.",
+    "sources": [
+      [
+        "Population",
+        "https://example.org/town"
+      ],
+      [
+        "Register",
+        "https://example.org/register"
+      ],
+      [
+        "Review memo",
+        "https://example.org/memo"
+      ]
+    ],
+    "notes": {
+      "history": [
+        "An amendment changed suicide to undetermined.",
+        [
+          1
+        ]
+      ],
+      "challenge": [
+        "Two sources give different entry times.",
+        [
+          1,
+          2
+        ]
+      ],
+      "counter": [
+        "The recording clock may have been fast.",
+        [
+          2
+        ]
+      ],
+      "process": [
+        "The reviewer did not obtain a calibration record.",
+        [
+          2
+        ]
+      ],
+      "assessment": [
+        "Access during this period remains unclear.",
+        [
+          1,
+          2
+        ]
+      ],
+      "request": [
+        "Seek the clock calibration report.",
+        [
+          2
+        ]
+      ],
+      "test": [
+        "If both clocks agree, revisit the entry discrepancy.",
+        [
+          2
+        ]
+      ]
+    },
+    "clock": {
+      "times": [
+        "13:05",
+        "13:30"
+      ],
+      "fast_seconds": 300,
+      "logged": "13:08"
+    }
+  }
+]
