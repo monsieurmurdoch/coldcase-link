@@ -60,8 +60,10 @@ def extract_dates(text):
 
 
 def related(key, data, notes, scenes, assertions):
-    facts, aliases, ref = data
-    events = [{"day": str(facts.day), "ref": ref, "type": "record date"}]
+    events, aliases = [], []
+    if data:
+        facts, aliases, ref = data
+        events.append({"day": str(facts.day), "ref": ref, "type": "record date"})
     links, images, ledger = [], [], defaultdict(list)
     for note in notes:
         match = "analyst link" if key in note["links"] else mention(note["text"], key, aliases)
@@ -70,7 +72,7 @@ def related(key, data, notes, scenes, assertions):
             for event in extract_dates(note["text"]):
                 events.append({**event, "ref": note["ref"], "type": "unverified mention"})
     for source, scene, stamp, w, s, e, n in scenes:
-        if w <= facts.longitude <= e and s <= facts.latitude <= n:
+        if data and w <= facts.longitude <= e and s <= facts.latitude <= n:
             images.append(dict(ref=source, id=scene, day=str(stamp), days_from_event=(stamp-facts.day).days))
     for a in assertions:
         if a["case"] == key:
@@ -86,7 +88,15 @@ def research(manifest, online=False):
     cfg, cases, notes, scenes, counts, sources, claims = load(manifest, online)
     from .passages import retrieve
     reviews = []
-    for key in cfg["queries"]:
+    subjects = []
+    for item in cfg.get("subjects", []):
+        refs = set(item["references"])
+        if not refs or refs - {n["ref"] for n in notes}:
+            raise ValueError("subject must reference existing text sources")
+        scoped = [dict(n, links=[item["id"]]) for n in notes if n["ref"] in refs]
+        profile = related(item["id"], None, scoped, [], claims)
+        subjects.append(dict(id=item["id"], title=item["title"], evidence=profile))
+    for key in cfg.get("queries", []):
         reverse = key in cases["found"]
         source, target = ("found", "missing") if reverse else ("missing", "found")
         data = cases[source][key]
@@ -112,7 +122,7 @@ def research(manifest, online=False):
     return {"notice": "Private working hypotheses. Check all original sources. Never publish leads.",
             "as_of": cfg.get("as_of", str(date.today())), "sources": sources,
             "passages": [{"question": q, "results": retrieve(q, notes)} for q in cfg.get("questions", [])],
-            "reviews": reviews, "agency_context": by_agency}
+            "subjects": subjects, "reviews": reviews, "agency_context": by_agency}
 
 
 def save_private(path, data):

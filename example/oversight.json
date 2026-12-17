@@ -1,0 +1,41 @@
+{
+  "as_of": "2020-01-01",
+  "queries": [],
+  "subjects": [
+    {
+      "id": "REVIEW-01",
+      "title": "Fictional county review",
+      "references": [
+        "PRESS",
+        "COURT"
+      ]
+    }
+  ],
+  "questions": [
+    "Who ordered an outside review?",
+    "What date was the last sighting?"
+  ],
+  "sources": [
+    {
+      "kind": "article",
+      "ref": "PRESS",
+      "file": "press.txt",
+      "published": "2006-07-11",
+      "cite": "Fictional local newspaper, page 3"
+    },
+    {
+      "kind": "court",
+      "ref": "COURT",
+      "file": "court.txt",
+      "published": "2009-01-01",
+      "cite": "Fictional docket, item 7"
+    },
+    {
+      "kind": "assertions",
+      "ref": "NOTES",
+      "file": "oversight.csv",
+      "cite": "Analyst extractions",
+      "published": "2009-01-02"
+    }
+  ]
+}

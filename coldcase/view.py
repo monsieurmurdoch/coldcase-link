@@ -46,6 +46,8 @@ def render(report):
 <title>Private review • Coldcase Link</title><style>{STYLE}</style><main>
 <header>Coldcase Link <span>Private / {esc(report['as_of'])}</span></header>
 <h1>Evidence review</h1><aside>{esc(report['notice'])} Scores are ordering aids. A flag requests human review.</aside>"""]
+    for subject in report.get("subjects", []):
+        out.append(f"<h2>{esc(subject['title'])}</h2><section>" + evidence(subject["evidence"]) + "</section>")
     for r in report["reviews"]:
         out.append(f"<h2>{esc(r['id'])}</h2><small>{esc(r['role'])} · {esc(r['source'])}</small>")
         out.append("<section>" + evidence(r["evidence"]) + "</section>")
