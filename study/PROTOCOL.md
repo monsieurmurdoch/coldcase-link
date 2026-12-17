@@ -1,0 +1,13 @@
+# Pilot protocol • 17 December 2026
+
+The researcher read the outcome register before choosing this task. This is a retrospective retrieval test, not a blinded prospective study. The comparator is fixed before inspecting individual archive features, ranks or scores. It sees no names, case IDs, agency names, ranks, prose, outcome register, race, model weights, or internet. A separate evaluator joins labels after ranking.
+
+**Population.** Use the city GeoJSON at [the May 2020 revision of The Lost People](https://github.com/JSeibel55/The-Lost-People/tree/afc94202ca181437a61158e6b564d32d0e87ec65). SHA-256 29763d1ac39808a873903d72a813be53a30d67a9e9ca4ab425cbbca53378066a. Exclude unparseable dates, dates after May 19, 2020, invalid ages or coordinates. Count exclusions. Never silently drop a labeled case. Coordinates represent cities.
+
+**Selection.** Take the first three entries in the [Doe Network assisted resolutions register](https://doenetwork.org/cases/closed.php) as seen on 2026-12-17 with both MP and UP IDs in that file and an explicit, later submission month. Evaluate MP24043, MP19970 and MP22998 in that order. Every eligible UP competes. Repeat from each true UP toward all eligible MPs as a secondary sensitivity analysis. Do not count the reverse direction as three more cases.
+
+**Ranking.** Remove impossible chronology. Start at 100 and subtract 12 ln(1 + km / 25), 9 ln(1 + elapsed days / 30), 4 per year of age interval gap capped at 40 (6 if unknown), 42 for conflicting recorded sex or 6 if unknown. Expand possible age at death for elapsed time. No jurisdiction boundary. Compare with time and distance alone. Use pessimistic rank at ties, rounded to six decimals. No score is a probability.
+
+**Endpoints.** Primary outcome is the verified counterpart within five review positions. Report top one, reciprocal rank, actual ranks, higher or tied distractors, counts and wall time. For each query remove its labeled partner and count flags among the remainder. Flag only if score ≥70, margin over second ≥8, sex consistent and known age ranges compatible. Treat these as apparent false flags under a one-counterpart assumption. Computation is local with no paid API. Manual verification time is separate. No tuning or replacing failed examples.
+
+**Expansion.** For 100 cases, use independent label custodians, dated sources predating the first known lead, a frozen cohort ordered before results are read, and record all unavailable rows. Use separate development and test cohorts. Include difficult and out-of-area matches and genuine no-match queries. Do not extrapolate from volunteer successes.
