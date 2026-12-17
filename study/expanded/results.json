@@ -1,0 +1,2126 @@
+{
+  "archive_sha256": "29763d1ac39808a873903d72a813be53a30d67a9e9ca4ab425cbbca53378066a",
+  "manifest_sha256": {
+    "cohort": "3683f84e2e964fa3e45b484a6109ba0feb8944c5a7f7734ad79d0082571ebb24",
+    "coverage": "94bfac17873dd7254801fb05f64dba9f8472598e0b547ace8a02cfbfe6dbae63"
+  },
+  "archive": {
+    "missing_raw": 16655,
+    "missing_valid": 16651,
+    "unidentified_raw": 10147,
+    "unidentified_valid": 10142,
+    "unidentified_invalid": 3,
+    "unidentified_future": 2,
+    "missing_future": 2,
+    "missing_invalid": 2
+  },
+  "pairs": {
+    "full": {
+      "top1": {
+        "count": 6,
+        "denominator": 31,
+        "wilson95": [
+          0.0919,
+          0.3628
+        ]
+      },
+      "top5": {
+        "count": 13,
+        "denominator": 31,
+        "wilson95": [
+          0.2642,
+          0.5923
+        ]
+      },
+      "mrr": 0.29885,
+      "median_rank_if_eligible": 8
+    },
+    "baseline": {
+      "top1": {
+        "count": 4,
+        "denominator": 31,
+        "wilson95": [
+          0.0513,
+          0.2885
+        ]
+      },
+      "top5": {
+        "count": 9,
+        "denominator": 31,
+        "wilson95": [
+          0.161,
+          0.4659
+        ]
+      },
+      "mrr": 0.225181,
+      "median_rank_if_eligible": 16
+    },
+    "ineligible": 2,
+    "full_only_top5": 6,
+    "baseline_only_top5": 2,
+    "true_flag": {
+      "count": 1,
+      "denominator": 31,
+      "wilson95": [
+        0.0057,
+        0.1619
+      ]
+    },
+    "wrong_flag": {
+      "count": 3,
+      "denominator": 31,
+      "wilson95": [
+        0.0335,
+        0.249
+      ]
+    },
+    "withheld_flag": {
+      "count": 3,
+      "denominator": 31,
+      "wilson95": [
+        0.0335,
+        0.249
+      ]
+    }
+  },
+  "by_basis": {
+    "IDs": {
+      "full": {
+        "top1": {
+          "count": 1,
+          "denominator": 8,
+          "wilson95": [
+            0.0224,
+            0.4709
+          ]
+        },
+        "top5": {
+          "count": 2,
+          "denominator": 8,
+          "wilson95": [
+            0.0715,
+            0.5907
+          ]
+        },
+        "mrr": 0.197637,
+        "median_rank_if_eligible": 11
+      },
+      "baseline": {
+        "top1": {
+          "count": 0,
+          "denominator": 8,
+          "wilson95": [
+            0,
+            0.3244
+          ]
+        },
+        "top5": {
+          "count": 1,
+          "denominator": 8,
+          "wilson95": [
+            0.0224,
+            0.4709
+          ]
+        },
+        "mrr": 0.078925,
+        "median_rank_if_eligible": 20
+      },
+      "ineligible": 1,
+      "full_only_top5": 1,
+      "baseline_only_top5": 0,
+      "true_flag": {
+        "count": 0,
+        "denominator": 8,
+        "wilson95": [
+          0,
+          0.3244
+        ]
+      },
+      "wrong_flag": {
+        "count": 0,
+        "denominator": 8,
+        "wilson95": [
+          0,
+          0.3244
+        ]
+      },
+      "withheld_flag": {
+        "count": 0,
+        "denominator": 8,
+        "wilson95": [
+          0,
+          0.3244
+        ]
+      }
+    },
+    "UP + dated MP": {
+      "full": {
+        "top1": {
+          "count": 3,
+          "denominator": 6,
+          "wilson95": [
+            0.1876,
+            0.8124
+          ]
+        },
+        "top5": {
+          "count": 4,
+          "denominator": 6,
+          "wilson95": [
+            0.3,
+            0.9032
+          ]
+        },
+        "mrr": 0.540616,
+        "median_rank_if_eligible": 3.0
+      },
+      "baseline": {
+        "top1": {
+          "count": 2,
+          "denominator": 6,
+          "wilson95": [
+            0.0968,
+            0.7
+          ]
+        },
+        "top5": {
+          "count": 3,
+          "denominator": 6,
+          "wilson95": [
+            0.1876,
+            0.8124
+          ]
+        },
+        "mrr": 0.460597,
+        "median_rank_if_eligible": 4.5
+      },
+      "ineligible": 0,
+      "full_only_top5": 1,
+      "baseline_only_top5": 0,
+      "true_flag": {
+        "count": 0,
+        "denominator": 6,
+        "wilson95": [
+          0,
+          0.3903
+        ]
+      },
+      "wrong_flag": {
+        "count": 0,
+        "denominator": 6,
+        "wilson95": [
+          0,
+          0.3903
+        ]
+      },
+      "withheld_flag": {
+        "count": 0,
+        "denominator": 6,
+        "wilson95": [
+          0,
+          0.3903
+        ]
+      }
+    },
+    "date + place": {
+      "full": {
+        "top1": {
+          "count": 2,
+          "denominator": 17,
+          "wilson95": [
+            0.0329,
+            0.3434
+          ]
+        },
+        "top5": {
+          "count": 7,
+          "denominator": 17,
+          "wilson95": [
+            0.2161,
+            0.6399
+          ]
+        },
+        "mrr": 0.261151,
+        "median_rank_if_eligible": 10.5
+      },
+      "baseline": {
+        "top1": {
+          "count": 2,
+          "denominator": 17,
+          "wilson95": [
+            0.0329,
+            0.3434
+          ]
+        },
+        "top5": {
+          "count": 5,
+          "denominator": 17,
+          "wilson95": [
+            0.1328,
+            0.5313
+          ]
+        },
+        "mrr": 0.21092,
+        "median_rank_if_eligible": 20.0
+      },
+      "ineligible": 1,
+      "full_only_top5": 4,
+      "baseline_only_top5": 2,
+      "true_flag": {
+        "count": 1,
+        "denominator": 17,
+        "wilson95": [
+          0.0105,
+          0.2698
+        ]
+      },
+      "wrong_flag": {
+        "count": 3,
+        "denominator": 17,
+        "wilson95": [
+          0.0619,
+          0.4103
+        ]
+      },
+      "withheld_flag": {
+        "count": 3,
+        "denominator": 17,
+        "wilson95": [
+          0.0619,
+          0.4103
+        ]
+      }
+    }
+  },
+  "reverse": {
+    "full": {
+      "top1": {
+        "count": 5,
+        "denominator": 31,
+        "wilson95": [
+          0.0709,
+          0.3263
+        ]
+      },
+      "top5": {
+        "count": 11,
+        "denominator": 31,
+        "wilson95": [
+          0.2112,
+          0.5305
+        ]
+      },
+      "mrr": 0.249805,
+      "median_rank_if_eligible": 18
+    },
+    "baseline": {
+      "top1": {
+        "count": 2,
+        "denominator": 31,
+        "wilson95": [
+          0.0179,
+          0.2072
+        ]
+      },
+      "top5": {
+        "count": 7,
+        "denominator": 31,
+        "wilson95": [
+          0.114,
+          0.3981
+        ]
+      },
+      "mrr": 0.157268,
+      "median_rank_if_eligible": 21
+    },
+    "ineligible": 2,
+    "full_only_top5": 5,
+    "baseline_only_top5": 1,
+    "true_flag": {
+      "count": 1,
+      "denominator": 31,
+      "wilson95": [
+        0.0057,
+        0.1619
+      ]
+    },
+    "wrong_flag": {
+      "count": 6,
+      "denominator": 31,
+      "wilson95": [
+        0.0919,
+        0.3628
+      ]
+    },
+    "withheld_flag": {
+      "count": 9,
+      "denominator": 31,
+      "wilson95": [
+        0.161,
+        0.4659
+      ]
+    }
+  },
+  "controls": {
+    "false_flag": {
+      "count": 2,
+      "denominator": 69,
+      "wilson95": [
+        0.008,
+        0.0997
+      ]
+    }
+  },
+  "coverage": {
+    "overlap_with_pairs": 3,
+    "literal_name_present": {
+      "count": 7,
+      "denominator": 100,
+      "wilson95": [
+        0.0343,
+        0.1375
+      ]
+    },
+    "multiple_rows": 2,
+    "literal_name_eligible": 6,
+    "top5_literal": 2,
+    "top5_literal_baseline": 0
+  },
+  "rows": {
+    "forward": [
+      {
+        "key": "P01",
+        "basis": "date + place",
+        "eligible": 726,
+        "rank": 65,
+        "baseline_rank": 24,
+        "ahead_or_tied": 64,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P02",
+        "basis": "date + place",
+        "eligible": 5028,
+        "rank": 45,
+        "baseline_rank": 2,
+        "ahead_or_tied": 44,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P03",
+        "basis": "UP + dated MP",
+        "eligible": 5534,
+        "rank": 34,
+        "baseline_rank": 104,
+        "ahead_or_tied": 33,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P04",
+        "basis": "IDs",
+        "eligible": 5290,
+        "rank": 4,
+        "baseline_rank": 7,
+        "ahead_or_tied": 3,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P05",
+        "basis": "date + place",
+        "eligible": 8825,
+        "rank": 2,
+        "baseline_rank": 6,
+        "ahead_or_tied": 1,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P06",
+        "basis": "date + place",
+        "eligible": 7426,
+        "rank": 4,
+        "baseline_rank": 16,
+        "ahead_or_tied": 3,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P07",
+        "basis": "date + place",
+        "eligible": 9314,
+        "rank": 1,
+        "baseline_rank": 1,
+        "ahead_or_tied": 0,
+        "true_flag": true,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P08",
+        "basis": "UP + dated MP",
+        "eligible": 9368,
+        "rank": 5,
+        "baseline_rank": 7,
+        "ahead_or_tied": 4,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P09",
+        "basis": "date + place",
+        "eligible": 6168,
+        "rank": 88,
+        "baseline_rank": 698,
+        "ahead_or_tied": 87,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P10",
+        "basis": "UP + dated MP",
+        "eligible": 5623,
+        "rank": 1,
+        "baseline_rank": 2,
+        "ahead_or_tied": 0,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P11",
+        "basis": "date + place",
+        "eligible": 926,
+        "rank": 109,
+        "baseline_rank": 189,
+        "ahead_or_tied": 108,
+        "true_flag": false,
+        "wrong_flag": true,
+        "withheld_flag": true
+      },
+      {
+        "key": "P12",
+        "basis": "date + place",
+        "eligible": 6321,
+        "rank": 125,
+        "baseline_rank": 1,
+        "ahead_or_tied": 124,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P13",
+        "basis": "date + place",
+        "eligible": 1052,
+        "rank": 2,
+        "baseline_rank": 28,
+        "ahead_or_tied": 1,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P14",
+        "basis": "date + place",
+        "eligible": 8828,
+        "rank": 13,
+        "baseline_rank": 34,
+        "ahead_or_tied": 12,
+        "true_flag": false,
+        "wrong_flag": true,
+        "withheld_flag": true
+      },
+      {
+        "key": "P15",
+        "basis": "date + place",
+        "eligible": 4551,
+        "rank": 3,
+        "baseline_rank": 10,
+        "ahead_or_tied": 2,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P16",
+        "basis": "IDs",
+        "eligible": 9236,
+        "rank": 8,
+        "baseline_rank": 34,
+        "ahead_or_tied": 7,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P17",
+        "basis": "date + place",
+        "eligible": 5830,
+        "rank": 13,
+        "baseline_rank": 41,
+        "ahead_or_tied": 12,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P18",
+        "basis": "UP + dated MP",
+        "eligible": 1832,
+        "rank": 70,
+        "baseline_rank": 9,
+        "ahead_or_tied": 69,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P19",
+        "basis": "IDs",
+        "eligible": 7761,
+        "rank": 43,
+        "baseline_rank": 111,
+        "ahead_or_tied": 42,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P20",
+        "basis": "date + place",
+        "eligible": 5060,
+        "rank": 1,
+        "baseline_rank": 3,
+        "ahead_or_tied": 0,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P21",
+        "basis": "IDs",
+        "eligible": 4418,
+        "rank": 976,
+        "baseline_rank": 20,
+        "ahead_or_tied": 975,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P22",
+        "basis": "IDs",
+        "eligible": 457,
+        "rank": null,
+        "baseline_rank": null,
+        "ahead_or_tied": null,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P23",
+        "basis": "date + place",
+        "eligible": 6386,
+        "rank": 89,
+        "baseline_rank": 80,
+        "ahead_or_tied": 88,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P24",
+        "basis": "UP + dated MP",
+        "eligible": 5382,
+        "rank": 1,
+        "baseline_rank": 1,
+        "ahead_or_tied": 0,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P25",
+        "basis": "UP + dated MP",
+        "eligible": 5097,
+        "rank": 1,
+        "baseline_rank": 1,
+        "ahead_or_tied": 0,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P26",
+        "basis": "IDs",
+        "eligible": 2244,
+        "rank": 1,
+        "baseline_rank": 3,
+        "ahead_or_tied": 0,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P27",
+        "basis": "date + place",
+        "eligible": 4348,
+        "rank": null,
+        "baseline_rank": null,
+        "ahead_or_tied": null,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P28",
+        "basis": "IDs",
+        "eligible": 6327,
+        "rank": 11,
+        "baseline_rank": 89,
+        "ahead_or_tied": 10,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P29",
+        "basis": "date + place",
+        "eligible": 8602,
+        "rank": 8,
+        "baseline_rank": 44,
+        "ahead_or_tied": 7,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P30",
+        "basis": "date + place",
+        "eligible": 8869,
+        "rank": 2,
+        "baseline_rank": 4,
+        "ahead_or_tied": 1,
+        "true_flag": false,
+        "wrong_flag": true,
+        "withheld_flag": true
+      },
+      {
+        "key": "P31",
+        "basis": "IDs",
+        "eligible": 1357,
+        "rank": 11,
+        "baseline_rank": 18,
+        "ahead_or_tied": 10,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      }
+    ],
+    "reverse": [
+      {
+        "key": "P01",
+        "basis": "date + place",
+        "eligible": 14647,
+        "rank": 458,
+        "baseline_rank": 48,
+        "ahead_or_tied": 457,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P02",
+        "basis": "date + place",
+        "eligible": 7770,
+        "rank": 32,
+        "baseline_rank": 3,
+        "ahead_or_tied": 31,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P03",
+        "basis": "UP + dated MP",
+        "eligible": 16331,
+        "rank": 141,
+        "baseline_rank": 431,
+        "ahead_or_tied": 140,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P04",
+        "basis": "IDs",
+        "eligible": 10566,
+        "rank": 18,
+        "baseline_rank": 40,
+        "ahead_or_tied": 17,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P05",
+        "basis": "date + place",
+        "eligible": 1976,
+        "rank": 5,
+        "baseline_rank": 6,
+        "ahead_or_tied": 4,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P06",
+        "basis": "date + place",
+        "eligible": 3638,
+        "rank": 2,
+        "baseline_rank": 7,
+        "ahead_or_tied": 1,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P07",
+        "basis": "date + place",
+        "eligible": 1281,
+        "rank": 1,
+        "baseline_rank": 1,
+        "ahead_or_tied": 0,
+        "true_flag": true,
+        "wrong_flag": false,
+        "withheld_flag": true
+      },
+      {
+        "key": "P08",
+        "basis": "UP + dated MP",
+        "eligible": 1422,
+        "rank": 7,
+        "baseline_rank": 15,
+        "ahead_or_tied": 6,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P09",
+        "basis": "date + place",
+        "eligible": 6819,
+        "rank": 94,
+        "baseline_rank": 590,
+        "ahead_or_tied": 93,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P10",
+        "basis": "UP + dated MP",
+        "eligible": 5544,
+        "rank": 1,
+        "baseline_rank": 2,
+        "ahead_or_tied": 0,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": true
+      },
+      {
+        "key": "P11",
+        "basis": "date + place",
+        "eligible": 16206,
+        "rank": 54,
+        "baseline_rank": 176,
+        "ahead_or_tied": 53,
+        "true_flag": false,
+        "wrong_flag": true,
+        "withheld_flag": true
+      },
+      {
+        "key": "P12",
+        "basis": "date + place",
+        "eligible": 4682,
+        "rank": 108,
+        "baseline_rank": 13,
+        "ahead_or_tied": 107,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P13",
+        "basis": "date + place",
+        "eligible": 15656,
+        "rank": 13,
+        "baseline_rank": 46,
+        "ahead_or_tied": 12,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P14",
+        "basis": "date + place",
+        "eligible": 2689,
+        "rank": 25,
+        "baseline_rank": 25,
+        "ahead_or_tied": 24,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P15",
+        "basis": "date + place",
+        "eligible": 7058,
+        "rank": 3,
+        "baseline_rank": 12,
+        "ahead_or_tied": 2,
+        "true_flag": false,
+        "wrong_flag": true,
+        "withheld_flag": true
+      },
+      {
+        "key": "P16",
+        "basis": "IDs",
+        "eligible": 1551,
+        "rank": 19,
+        "baseline_rank": 67,
+        "ahead_or_tied": 18,
+        "true_flag": false,
+        "wrong_flag": true,
+        "withheld_flag": true
+      },
+      {
+        "key": "P17",
+        "basis": "date + place",
+        "eligible": 7747,
+        "rank": 22,
+        "baseline_rank": 133,
+        "ahead_or_tied": 21,
+        "true_flag": false,
+        "wrong_flag": true,
+        "withheld_flag": true
+      },
+      {
+        "key": "P18",
+        "basis": "UP + dated MP",
+        "eligible": 13257,
+        "rank": 537,
+        "baseline_rank": 21,
+        "ahead_or_tied": 536,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P19",
+        "basis": "IDs",
+        "eligible": 9987,
+        "rank": 59,
+        "baseline_rank": 213,
+        "ahead_or_tied": 58,
+        "true_flag": false,
+        "wrong_flag": true,
+        "withheld_flag": true
+      },
+      {
+        "key": "P20",
+        "basis": "date + place",
+        "eligible": 7118,
+        "rank": 3,
+        "baseline_rank": 5,
+        "ahead_or_tied": 2,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P21",
+        "basis": "IDs",
+        "eligible": 7820,
+        "rank": 444,
+        "baseline_rank": 58,
+        "ahead_or_tied": 443,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P22",
+        "basis": "IDs",
+        "eligible": 15044,
+        "rank": null,
+        "baseline_rank": null,
+        "ahead_or_tied": null,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P23",
+        "basis": "date + place",
+        "eligible": 4879,
+        "rank": 269,
+        "baseline_rank": 198,
+        "ahead_or_tied": 268,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P24",
+        "basis": "UP + dated MP",
+        "eligible": 5840,
+        "rank": 1,
+        "baseline_rank": 2,
+        "ahead_or_tied": 0,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P25",
+        "basis": "UP + dated MP",
+        "eligible": 6194,
+        "rank": 1,
+        "baseline_rank": 1,
+        "ahead_or_tied": 0,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P26",
+        "basis": "IDs",
+        "eligible": 13264,
+        "rank": 1,
+        "baseline_rank": 7,
+        "ahead_or_tied": 0,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P27",
+        "basis": "date + place",
+        "eligible": 7111,
+        "rank": null,
+        "baseline_rank": null,
+        "ahead_or_tied": null,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P28",
+        "basis": "IDs",
+        "eligible": 4859,
+        "rank": 23,
+        "baseline_rank": 76,
+        "ahead_or_tied": 22,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P29",
+        "basis": "date + place",
+        "eligible": 6569,
+        "rank": 15,
+        "baseline_rank": 54,
+        "ahead_or_tied": 14,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": false
+      },
+      {
+        "key": "P30",
+        "basis": "date + place",
+        "eligible": 1815,
+        "rank": 2,
+        "baseline_rank": 4,
+        "ahead_or_tied": 1,
+        "true_flag": false,
+        "wrong_flag": false,
+        "withheld_flag": true
+      },
+      {
+        "key": "P31",
+        "basis": "IDs",
+        "eligible": 13501,
+        "rank": 4,
+        "baseline_rank": 6,
+        "ahead_or_tied": 3,
+        "true_flag": false,
+        "wrong_flag": true,
+        "withheld_flag": true
+      }
+    ],
+    "controls": [
+      {
+        "key": "C01",
+        "eligible": 1495,
+        "false_flag": false
+      },
+      {
+        "key": "C02",
+        "eligible": 2045,
+        "false_flag": false
+      },
+      {
+        "key": "C03",
+        "eligible": 63,
+        "false_flag": false
+      },
+      {
+        "key": "C04",
+        "eligible": 762,
+        "false_flag": false
+      },
+      {
+        "key": "C05",
+        "eligible": 1123,
+        "false_flag": false
+      },
+      {
+        "key": "C06",
+        "eligible": 731,
+        "false_flag": false
+      },
+      {
+        "key": "C07",
+        "eligible": 548,
+        "false_flag": false
+      },
+      {
+        "key": "C08",
+        "eligible": 1727,
+        "false_flag": false
+      },
+      {
+        "key": "C09",
+        "eligible": 1136,
+        "false_flag": false
+      },
+      {
+        "key": "C10",
+        "eligible": 4853,
+        "false_flag": false
+      },
+      {
+        "key": "C11",
+        "eligible": 2465,
+        "false_flag": false
+      },
+      {
+        "key": "C12",
+        "eligible": 355,
+        "false_flag": false
+      },
+      {
+        "key": "C13",
+        "eligible": 1824,
+        "false_flag": false
+      },
+      {
+        "key": "C14",
+        "eligible": 397,
+        "false_flag": false
+      },
+      {
+        "key": "C15",
+        "eligible": 654,
+        "false_flag": false
+      },
+      {
+        "key": "C16",
+        "eligible": 871,
+        "false_flag": false
+      },
+      {
+        "key": "C17",
+        "eligible": 1186,
+        "false_flag": false
+      },
+      {
+        "key": "C18",
+        "eligible": 764,
+        "false_flag": false
+      },
+      {
+        "key": "C19",
+        "eligible": 1972,
+        "false_flag": false
+      },
+      {
+        "key": "C20",
+        "eligible": 3556,
+        "false_flag": false
+      },
+      {
+        "key": "C21",
+        "eligible": 3629,
+        "false_flag": false
+      },
+      {
+        "key": "C22",
+        "eligible": 531,
+        "false_flag": false
+      },
+      {
+        "key": "C23",
+        "eligible": 2027,
+        "false_flag": false
+      },
+      {
+        "key": "C24",
+        "eligible": 20,
+        "false_flag": false
+      },
+      {
+        "key": "C25",
+        "eligible": 1663,
+        "false_flag": false
+      },
+      {
+        "key": "C26",
+        "eligible": 1069,
+        "false_flag": false
+      },
+      {
+        "key": "C27",
+        "eligible": 931,
+        "false_flag": false
+      },
+      {
+        "key": "C28",
+        "eligible": 935,
+        "false_flag": false
+      },
+      {
+        "key": "C29",
+        "eligible": 3202,
+        "false_flag": true
+      },
+      {
+        "key": "C30",
+        "eligible": 350,
+        "false_flag": false
+      },
+      {
+        "key": "C31",
+        "eligible": 70,
+        "false_flag": false
+      },
+      {
+        "key": "C32",
+        "eligible": 344,
+        "false_flag": false
+      },
+      {
+        "key": "C33",
+        "eligible": 63,
+        "false_flag": false
+      },
+      {
+        "key": "C34",
+        "eligible": 1046,
+        "false_flag": false
+      },
+      {
+        "key": "C35",
+        "eligible": 144,
+        "false_flag": false
+      },
+      {
+        "key": "C36",
+        "eligible": 888,
+        "false_flag": false
+      },
+      {
+        "key": "C37",
+        "eligible": 343,
+        "false_flag": false
+      },
+      {
+        "key": "C38",
+        "eligible": 991,
+        "false_flag": false
+      },
+      {
+        "key": "C39",
+        "eligible": 1658,
+        "false_flag": false
+      },
+      {
+        "key": "C40",
+        "eligible": 1118,
+        "false_flag": false
+      },
+      {
+        "key": "C41",
+        "eligible": 5855,
+        "false_flag": false
+      },
+      {
+        "key": "C42",
+        "eligible": 3011,
+        "false_flag": false
+      },
+      {
+        "key": "C43",
+        "eligible": 741,
+        "false_flag": false
+      },
+      {
+        "key": "C44",
+        "eligible": 1934,
+        "false_flag": false
+      },
+      {
+        "key": "C45",
+        "eligible": 2135,
+        "false_flag": true
+      },
+      {
+        "key": "C46",
+        "eligible": 995,
+        "false_flag": false
+      },
+      {
+        "key": "C47",
+        "eligible": 531,
+        "false_flag": false
+      },
+      {
+        "key": "C48",
+        "eligible": 384,
+        "false_flag": false
+      },
+      {
+        "key": "C49",
+        "eligible": 669,
+        "false_flag": false
+      },
+      {
+        "key": "C50",
+        "eligible": 693,
+        "false_flag": false
+      },
+      {
+        "key": "C51",
+        "eligible": 8194,
+        "false_flag": false
+      },
+      {
+        "key": "C52",
+        "eligible": 401,
+        "false_flag": false
+      },
+      {
+        "key": "C53",
+        "eligible": 1014,
+        "false_flag": false
+      },
+      {
+        "key": "C54",
+        "eligible": 1673,
+        "false_flag": false
+      },
+      {
+        "key": "C55",
+        "eligible": 708,
+        "false_flag": false
+      },
+      {
+        "key": "C56",
+        "eligible": 246,
+        "false_flag": false
+      },
+      {
+        "key": "C57",
+        "eligible": 2988,
+        "false_flag": false
+      },
+      {
+        "key": "C58",
+        "eligible": 2515,
+        "false_flag": false
+      },
+      {
+        "key": "C59",
+        "eligible": 2512,
+        "false_flag": false
+      },
+      {
+        "key": "C60",
+        "eligible": 751,
+        "false_flag": false
+      },
+      {
+        "key": "C61",
+        "eligible": 1965,
+        "false_flag": false
+      },
+      {
+        "key": "C62",
+        "eligible": 74,
+        "false_flag": false
+      },
+      {
+        "key": "C63",
+        "eligible": 3706,
+        "false_flag": false
+      },
+      {
+        "key": "C64",
+        "eligible": 1271,
+        "false_flag": false
+      },
+      {
+        "key": "C65",
+        "eligible": 361,
+        "false_flag": false
+      },
+      {
+        "key": "C66",
+        "eligible": 1264,
+        "false_flag": false
+      },
+      {
+        "key": "C67",
+        "eligible": 151,
+        "false_flag": false
+      },
+      {
+        "key": "C68",
+        "eligible": 1978,
+        "false_flag": false
+      },
+      {
+        "key": "C69",
+        "eligible": 1270,
+        "false_flag": false
+      }
+    ],
+    "coverage": [
+      {
+        "key": "R001",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R002",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R003",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R004",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R005",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R006",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R007",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R008",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R009",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R010",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R011",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R012",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R013",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R014",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R015",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R016",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R017",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R018",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R019",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R020",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R021",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R022",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R023",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R024",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R025",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R026",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R027",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R028",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R029",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R030",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R031",
+        "literal_count": 1,
+        "eligible_literal_count": 1,
+        "rank": 6,
+        "baseline_rank": 18
+      },
+      {
+        "key": "R032",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R033",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R034",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R035",
+        "literal_count": 1,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R036",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R037",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R038",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R039",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R040",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R041",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R042",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R043",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R044",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R045",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R046",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R047",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R048",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R049",
+        "literal_count": 1,
+        "eligible_literal_count": 1,
+        "rank": 5,
+        "baseline_rank": 6
+      },
+      {
+        "key": "R050",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R051",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R052",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R053",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R054",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R055",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R056",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R057",
+        "literal_count": 2,
+        "eligible_literal_count": 2,
+        "rank": 1156,
+        "baseline_rank": 2397
+      },
+      {
+        "key": "R058",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R059",
+        "literal_count": 1,
+        "eligible_literal_count": 1,
+        "rank": 2,
+        "baseline_rank": 7
+      },
+      {
+        "key": "R060",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R061",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R062",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R063",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R064",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R065",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R066",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R067",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R068",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R069",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R070",
+        "literal_count": 2,
+        "eligible_literal_count": 2,
+        "rank": 1400,
+        "baseline_rank": 3401
+      },
+      {
+        "key": "R071",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R072",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R073",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R074",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R075",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R076",
+        "literal_count": 1,
+        "eligible_literal_count": 1,
+        "rank": 15,
+        "baseline_rank": 54
+      },
+      {
+        "key": "R077",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R078",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R079",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R080",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R081",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R082",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R083",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R084",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R085",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R086",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R087",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R088",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R089",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R090",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R091",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R092",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R093",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R094",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R095",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R096",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R097",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R098",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R099",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      },
+      {
+        "key": "R100",
+        "literal_count": 0,
+        "eligible_literal_count": 0,
+        "rank": null,
+        "baseline_rank": null
+      }
+    ]
+  }
+}
